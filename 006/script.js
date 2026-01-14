@@ -6,8 +6,8 @@
  * JavaScript のほうは変更箇所はなく、シェーダは少しだけ変更してあります。
  * ========================================================================= */
 
-import { WebGLUtility, ShaderProgram } from './lib/webgl.js';
-import { Pane } from './lib/tweakpane-4.0.0.min.js';
+import { WebGLUtility, ShaderProgram } from '../lib/webgl.js';
+import { Pane } from '../lib/tweakpane-4.0.0.min.js';
 
 window.addEventListener('DOMContentLoaded', async () => {
   // WebGLApp クラスの初期化とリサイズ処理の設定

@@ -1,10 +1,84 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <link rel="stylesheet" href="./style.css">
-    <script src="./script.js" type="module"></script>
+    <meta charset="UTF-8">
+    <title>001の課題</title>
+    <style>
+      * {margin: 0; padding: 0;}
+      html, body {
+        background-color: #ddd;
+        color: #333;
+        font-family: monospace;
+      }
+      h1 {
+        border-left: 50px solid #4a9;
+        font-size: 48px;
+        margin: 50px 0px;
+        padding: 10px 25px;
+      }
+      h2 {
+        margin: 50px 0px 20px;
+        padding: 10px 0px 0px;
+        border-bottom: 1px solid #4a9;
+      }
+      p {
+        font-family: sans-serif;
+        margin: 10px 20px 0px;
+      }
+      a {
+        text-decoration: none;
+        color: #07a;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      #wrap {
+        padding: 50px;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .number {
+        background-color: #4a9;
+        color: white;
+        font-family: monospace;
+        font-weight: bold;
+        text-align: center;
+        min-width: 64px;
+        margin: 0px 10px;
+        padding: 5px 10px;
+        display: inline-block;
+        border-radius: 4px;
+      }
+      .description {
+        color: #666;
+        font-size: 14px;
+        margin-left: 90px;
+        margin-top: 5px;
+      }
+    </style>
   </head>
   <body>
-    <canvas id="webgl-canvas"></canvas>
+    <div id="wrap">
+      <h1>001の課題</h1>
+
+      <h2>attribute と uniform の実験</h2>
+      <p>
+        <span class="number">003</span>
+        <a href="./003/">003の拡張 - attribute と uniform の違い</a>
+      </p>
+      <p class="description">
+        30個のカラフルな点を表示。スライダーで uniform（全点共通）の色を変更できる。
+      </p>
+
+      <h2>スライムの顔</h2>
+      <p>
+        <span class="number">006</span>
+        <a href="./006/">スライムの顔（クリックで震える）</a>
+      </p>
+      <p class="description">
+        1600個の点でスライムの顔を描画。クリックで震え、マウスに反応する。
+      </p>
+
+    </div>
   </body>
 </html>
